@@ -1,22 +1,5 @@
 <template>
   <footer ref="footerRef" class="footer">
-    <!-- Thin falling lines (CSS only, no canvas) -->
-    <div class="footer-drops" aria-hidden="true">
-      <span v-for="n in 18" :key="'d'+n" class="footer-drop" :style="{
-        '--left': (n * 5.5 - 2) + '%',
-        '--delay': (n * 0.37 % 4.2).toFixed(1) + 's',
-        '--h': (40 + (n % 4) * 12) + 'px',
-        '--speed': (4 + (n % 3) * 1.5).toFixed(1) + 's',
-        '--c': dropColors[n % dropColors.length],
-      }"></span>
-      <span v-for="n in 18" :key="'g'+n" class="footer-glow" :style="{
-        '--left': (n * 5.5 - 2) + '%',
-        '--delay': (n * 0.37 % 4.2).toFixed(1) + 's',
-        '--speed': (4 + (n % 3) * 1.5).toFixed(1) + 's',
-        '--c': dropColors[n % dropColors.length],
-      }"></span>
-    </div>
-
     <!-- Main Footer -->
     <div class="footer-main">
       <div class="container">
