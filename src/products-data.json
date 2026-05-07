@@ -1,0 +1,1105 @@
+{
+  "folders": [
+    {
+      "id": "offset-digital",
+      "name": "Offset & Digital Printing",
+      "count": 26
+    },
+    {
+      "id": "advertising-marketing",
+      "name": "Advertising & Marketing",
+      "count": 31
+    },
+    {
+      "id": "large-format",
+      "name": "Large Format Printing",
+      "count": 11
+    },
+    {
+      "id": "corporate",
+      "name": "Corporate",
+      "count": 23
+    },
+    {
+      "id": "signages",
+      "name": "Signages",
+      "count": 10
+    },
+    {
+      "id": "exhibition-work",
+      "name": "Exhibition Work",
+      "count": 7
+    },
+    {
+      "id": "labels-solutions",
+      "name": "Labels Solutions",
+      "count": 25
+    }
+  ],
+  "products": [
+    {
+      "slug": "offset-digital-books-printing",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Books Printing",
+      "image": "/products/offset-digital/books-printing.jpeg",
+      "description": "Books Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-box-printing",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Box Printing",
+      "image": "/products/offset-digital/box-printing.jpeg",
+      "description": "Box Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-brochure",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Brochure",
+      "image": "/products/offset-digital/brochure.png",
+      "description": "Brochure — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-business-cards",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Business Cards",
+      "image": "/products/offset-digital/business-cards.png",
+      "description": "Business Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-car-mat",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Car Mat",
+      "image": "/products/offset-digital/car-mat.png",
+      "description": "Car Mat — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-certificate-folder",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Certificate Folder",
+      "image": "/products/offset-digital/certificate-folder.png",
+      "description": "Certificate Folder — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-company-profile",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Company Profile",
+      "image": "/products/offset-digital/company-profile.png",
+      "description": "Company Profile — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-customized-envelopes",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Customized Envelopes",
+      "image": "/products/offset-digital/customized-envelopes.png",
+      "description": "Customized Envelopes — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-desk-calendar",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Desk Calendar",
+      "image": "/products/offset-digital/desk-calendar.png",
+      "description": "Desk Calendar — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-die-cut-folders",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Die Cut Folders",
+      "image": "/products/offset-digital/die-cut-folders.png",
+      "description": "Die Cut Folders — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-embossed-business-cards",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Embossed Business Cards",
+      "image": "/products/offset-digital/embossed-business-cards.png",
+      "description": "Embossed Business Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-flyers",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Flyers",
+      "image": "/products/offset-digital/flyers.jpeg",
+      "description": "Flyers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-gold-foil-business-card",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Gold Foil Business Card",
+      "image": "/products/offset-digital/gold-foil-business-card.png",
+      "description": "Gold Foil Business Card — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-invoice-ncr-books",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Invoice NCR Books",
+      "image": "/products/offset-digital/invoice-ncr-books.png",
+      "description": "Invoice NCR Books — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-kraft-business-cards",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Kraft Business Cards",
+      "image": "/products/offset-digital/kraft-business-cards.png",
+      "description": "Kraft Business Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-letterhead",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Letterhead",
+      "image": "/products/offset-digital/letterhead.png",
+      "description": "Letterhead — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-magazine",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Magazine",
+      "image": "/products/offset-digital/magazine.png",
+      "description": "Magazine — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-manular-business-card",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Manular Business Card",
+      "image": "/products/offset-digital/manular-business-card.png",
+      "description": "Manular Business Card — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-matte-softtouch-business-cards",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Matte Soft‑touch Business Cards",
+      "image": "/products/offset-digital/matte-softtouch-business-cards.png",
+      "description": "Matte Soft‑touch Business Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-metal-business-card",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Metal Business Card",
+      "image": "/products/offset-digital/metal-business-card.png",
+      "description": "Metal Business Card — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-notepads-printing",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Notepads Printing",
+      "image": "/products/offset-digital/notepads-printing.jpg",
+      "description": "Notepads Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-paper-bags-printing",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Paper Bags Printing",
+      "image": "/products/offset-digital/paper-bags-printing.jpeg",
+      "description": "Paper Bags Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-spot-uv-varnish-business-card",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Spot UV Varnish Business Card",
+      "image": "/products/offset-digital/spot-uv-varnish-business-card.png",
+      "description": "Spot UV Varnish Business Card — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-stickers",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Stickers",
+      "image": "/products/offset-digital/stickers.png",
+      "description": "Stickers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-table-mat",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Table Mat",
+      "image": "/products/offset-digital/table-mat.png",
+      "description": "Table Mat — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "offset-digital-table-tent-cards",
+      "folder": "offset-digital",
+      "folderName": "Offset & Digital Printing",
+      "name": "Table Tent Cards",
+      "image": "/products/offset-digital/table-tent-cards.jpeg",
+      "description": "Table Tent Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-advertising-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Advertising Flags",
+      "image": "/products/advertising-marketing/advertising-flags.png",
+      "description": "Advertising Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-barricade-branding",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Barricade Branding",
+      "image": "/products/advertising-marketing/barricade-branding.png",
+      "description": "Barricade Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-bean-bags-printing",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Bean Bags Printing",
+      "image": "/products/advertising-marketing/bean-bags-printing.png",
+      "description": "Bean Bags Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-bunting-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Bunting Flags",
+      "image": "/products/advertising-marketing/bunting-flags.jpeg",
+      "description": "Bunting Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-canopy-tent",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Canopy Tent",
+      "image": "/products/advertising-marketing/canopy-tent.png",
+      "description": "Canopy Tent — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-conference-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Conference Flags",
+      "image": "/products/advertising-marketing/conference-flags.png",
+      "description": "Conference Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-curve-top-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Curve Top Flags",
+      "image": "/products/advertising-marketing/curve-top-flags.jpg",
+      "description": "Curve Top Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-curved-pop-up",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Curved Pop up",
+      "image": "/products/advertising-marketing/curved-pop-up.png",
+      "description": "Curved Pop up — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-cushion-printing",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Cushion Printing",
+      "image": "/products/advertising-marketing/cushion-printing.jpeg",
+      "description": "Cushion Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-custom-table-covers",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Custom Table Covers",
+      "image": "/products/advertising-marketing/custom-table-covers.png",
+      "description": "Custom Table Covers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-display-stands",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Display Stands",
+      "image": "/products/advertising-marketing/display-stands.png",
+      "description": "Display Stands — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-drawstring-bag",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Drawstring Bag",
+      "image": "/products/advertising-marketing/drawstring-bag.png",
+      "description": "Drawstring Bag — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-easel-stands",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Easel Stands",
+      "image": "/products/advertising-marketing/easel-stands.png",
+      "description": "Easel Stands — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-fabric-backdrop",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Fabric Backdrop",
+      "image": "/products/advertising-marketing/fabric-backdrop.png",
+      "description": "Fabric Backdrop — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-fabric-pop-up",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Fabric Pop up",
+      "image": "/products/advertising-marketing/fabric-pop-up.png",
+      "description": "Fabric Pop up — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-forex-and-foam-bord",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Forex And Foam Bord",
+      "image": "/products/advertising-marketing/forex-and-foam-bord.png",
+      "description": "Forex And Foam Bord — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-l-shape-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "L-Shape Flags",
+      "image": "/products/advertising-marketing/l-shape-flags.jpg",
+      "description": "L-Shape Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-metal-a-board",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Metal A Board",
+      "image": "/products/advertising-marketing/metal-a-board.png",
+      "description": "Metal A Board — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-metal-brochure-stand",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Metal Brochure Stand",
+      "image": "/products/advertising-marketing/metal-brochure-stand.png",
+      "description": "Metal Brochure Stand — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-pop-up-counter",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "POP - Up Counter",
+      "image": "/products/advertising-marketing/pop-up-counter.png",
+      "description": "POP - Up Counter — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-promotion-table",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Promotion Table",
+      "image": "/products/advertising-marketing/promotion-table.png",
+      "description": "Promotion Table — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-roll-up-banners-more-sizes",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Roll up banners (more sizes)",
+      "image": "/products/advertising-marketing/roll-up-banners-more-sizes.png",
+      "description": "Roll up banners (more sizes) — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-roll-up-banners",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Roll up banners",
+      "image": "/products/advertising-marketing/roll-up-banners.png",
+      "description": "Roll up banners — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-spring-a-board",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Spring a Board",
+      "image": "/products/advertising-marketing/spring-a-board.png",
+      "description": "Spring a Board — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-step-and-repeat-backdrop",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Step and Repeat Backdrop",
+      "image": "/products/advertising-marketing/step-and-repeat-backdrop.png",
+      "description": "Step and Repeat Backdrop — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-table-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Table Flags",
+      "image": "/products/advertising-marketing/table-flags.png",
+      "description": "Table Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-teardrop-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Teardrop Flags",
+      "image": "/products/advertising-marketing/teardrop-flags.jpg",
+      "description": "Teardrop Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-telescopic-flags",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Telescopic Flags",
+      "image": "/products/advertising-marketing/telescopic-flags.webp",
+      "description": "Telescopic Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-umbrella",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Umbrella",
+      "image": "/products/advertising-marketing/umbrella.png",
+      "description": "Umbrella — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-velcro-fabric-backdrop",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Velcro Fabric Backdrop",
+      "image": "/products/advertising-marketing/velcro-fabric-backdrop.png",
+      "description": "Velcro Fabric Backdrop — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "advertising-marketing-velcro-fabric-backdrop",
+      "folder": "advertising-marketing",
+      "folderName": "Advertising & Marketing",
+      "name": "Velcro Fabric Backdrop_",
+      "image": "/products/advertising-marketing/velcro-fabric-backdrop.png",
+      "description": "Velcro Fabric Backdrop_ — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-decal",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Decal",
+      "image": "/products/large-format/decal.jpg",
+      "description": "Decal — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-fence-banners",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Fence Banners",
+      "image": "/products/large-format/fence-banners.png",
+      "description": "Fence Banners — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-glass-facade-branding",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Glass Facade Branding",
+      "image": "/products/large-format/glass-facade-branding.png",
+      "description": "Glass Facade Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-outdoor-feather-flags",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Outdoor Feather Flags",
+      "image": "/products/large-format/outdoor-feather-flags.png",
+      "description": "Outdoor Feather Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-outdoor-fence-banners",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Outdoor Fence Banners",
+      "image": "/products/large-format/outdoor-fence-banners.png",
+      "description": "Outdoor Fence Banners — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-roll-up-banners",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Roll up banners",
+      "image": "/products/large-format/roll-up-banners.png",
+      "description": "Roll up banners — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-showroom-branding",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Showroom Branding",
+      "image": "/products/large-format/showroom-branding.png",
+      "description": "Showroom Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-vehicle-branding",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Vehicle Branding",
+      "image": "/products/large-format/vehicle-branding.png",
+      "description": "Vehicle Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-vinyl-lettering",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Vinyl Lettering",
+      "image": "/products/large-format/vinyl-lettering.jpeg",
+      "description": "Vinyl Lettering — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-wall-branding",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Wall Branding",
+      "image": "/products/large-format/wall-branding.png",
+      "description": "Wall Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "large-format-wallpapers",
+      "folder": "large-format",
+      "folderName": "Large Format Printing",
+      "name": "Wallpapers",
+      "image": "/products/large-format/wallpapers.png",
+      "description": "Wallpapers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-award",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Award",
+      "image": "/products/corporate/award.png",
+      "description": "Award — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-awards",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Awards",
+      "image": "/products/corporate/awards.png",
+      "description": "Awards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-badges",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Badges",
+      "image": "/products/corporate/badges.png",
+      "description": "Badges — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-balloon-printing",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Balloon Printing",
+      "image": "/products/corporate/balloon-printing.png",
+      "description": "Balloon Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-bottles-printing",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Bottles Printing",
+      "image": "/products/corporate/bottles-printing.jpeg",
+      "description": "Bottles Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-branded-caps",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Branded Caps",
+      "image": "/products/corporate/branded-caps.png",
+      "description": "Branded Caps — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-certificates-with-frame",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Certificates with Frame",
+      "image": "/products/corporate/certificates-with-frame.png",
+      "description": "Certificates with Frame — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-coroplast-signs",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Coroplast Signs",
+      "image": "/products/corporate/coroplast-signs.png",
+      "description": "Coroplast Signs — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-crystal-awards-printing",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Crystal Awards Printing",
+      "image": "/products/corporate/crystal-awards-printing.jpeg",
+      "description": "Crystal Awards Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-epoxy-badge",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Epoxy Badge",
+      "image": "/products/corporate/epoxy-badge.jpeg",
+      "description": "Epoxy Badge — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-fabric-wristbands",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Fabric Wristbands",
+      "image": "/products/corporate/fabric-wristbands.jpeg",
+      "description": "Fabric Wristbands — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-hoodie",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Hoodie",
+      "image": "/products/corporate/hoodie.png",
+      "description": "Hoodie — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-id-cards",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "ID Cards",
+      "image": "/products/corporate/id-cards.png",
+      "description": "ID Cards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-jute-bags",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Jute Bags",
+      "image": "/products/corporate/jute-bags.png",
+      "description": "Jute Bags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-lanyards",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Lanyards",
+      "image": "/products/corporate/lanyards.png",
+      "description": "Lanyards — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-notebooks-branding",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Notebooks Branding",
+      "image": "/products/corporate/notebooks-branding.png",
+      "description": "Notebooks Branding — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-pen-printing",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Pen Printing",
+      "image": "/products/corporate/pen-printing.jpeg",
+      "description": "Pen Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-polo-tshirt",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Polo Tshirt",
+      "image": "/products/corporate/polo-tshirt.png",
+      "description": "Polo Tshirt — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-printed-mugs",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Printed Mugs",
+      "image": "/products/corporate/printed-mugs.png",
+      "description": "Printed Mugs — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-round-neck-tshirt",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Round Neck Tshirt",
+      "image": "/products/corporate/round-neck-tshirt.jpeg",
+      "description": "Round Neck Tshirt — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-table-flags",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Table Flags",
+      "image": "/products/corporate/table-flags.png",
+      "description": "Table Flags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-tote-bags",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Tote Bags",
+      "image": "/products/corporate/tote-bags.png",
+      "description": "Tote Bags — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "corporate-welcome-kits",
+      "folder": "corporate",
+      "folderName": "Corporate",
+      "name": "Welcome Kits",
+      "image": "/products/corporate/welcome-kits.png",
+      "description": "Welcome Kits — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-3d-acrylic-signage",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "3D Acrylic Signage",
+      "image": "/products/signages/3d-acrylic-signage.png",
+      "description": "3D Acrylic Signage — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-3d-metal-backlit",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "3D Metal Backlit",
+      "image": "/products/signages/3d-metal-backlit.png",
+      "description": "3D Metal Backlit — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-acp-sign-board",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "ACP Sign Board",
+      "image": "/products/signages/acp-sign-board.jpeg",
+      "description": "ACP Sign Board — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-acrylic-name-plates",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Acrylic Name Plates",
+      "image": "/products/signages/acrylic-name-plates.jpg",
+      "description": "Acrylic Name Plates — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-brass-name-plates",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Brass Name Plates",
+      "image": "/products/signages/brass-name-plates.jpg",
+      "description": "Brass Name Plates — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-flex-board",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Flex Board",
+      "image": "/products/signages/flex-board.jpeg",
+      "description": "Flex Board — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-neon-signage",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Neon Signage",
+      "image": "/products/signages/neon-signage.png",
+      "description": "Neon Signage — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-stainless-steel-name-plates",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Stainless Steel Name Plates",
+      "image": "/products/signages/stainless-steel-name-plates.jpg",
+      "description": "Stainless Steel Name Plates — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-table-top-name-plate",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Table Top Name Plate",
+      "image": "/products/signages/table-top-name-plate.png",
+      "description": "Table Top Name Plate — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "signages-wooden-name-plates",
+      "folder": "signages",
+      "folderName": "Signages",
+      "name": "Wooden Name Plates",
+      "image": "/products/signages/wooden-name-plates.jpg",
+      "description": "Wooden Name Plates — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-booth-braning",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Booth Braning",
+      "image": "/products/exhibition-work/booth-braning.jpg",
+      "description": "Booth Braning — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-both-setup",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Both setup",
+      "image": "/products/exhibition-work/both-setup.png",
+      "description": "Both setup — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-canopy-tent",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Canopy Tent",
+      "image": "/products/exhibition-work/canopy-tent.png",
+      "description": "Canopy Tent — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-coroplast-signs",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Coroplast Signs",
+      "image": "/products/exhibition-work/coroplast-signs.png",
+      "description": "Coroplast Signs — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-pop-display-stands",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "POP Display Stands",
+      "image": "/products/exhibition-work/pop-display-stands.png",
+      "description": "POP Display Stands — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-pop-up-display",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Pop Up Display",
+      "image": "/products/exhibition-work/pop-up-display.jpg",
+      "description": "Pop Up Display — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "exhibition-work-shell-scheme",
+      "folder": "exhibition-work",
+      "folderName": "Exhibition Work",
+      "name": "Shell Scheme",
+      "image": "/products/exhibition-work/shell-scheme.png",
+      "description": "Shell Scheme — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-citizen-printers",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Citizen Printers",
+      "image": "/products/labels-solutions/01-citizen-printers.png",
+      "description": "Citizen Printers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-tsc-printers",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "TSC Printers",
+      "image": "/products/labels-solutions/02-tsc-printers.png",
+      "description": "TSC Printers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-zebra-barcode-printers",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Zebra Barcode Printers",
+      "image": "/products/labels-solutions/03-zebra-barcode-printers.png",
+      "description": "Zebra Barcode Printers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-3m-silver-asset-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "3M Silver Asset Labels",
+      "image": "/products/labels-solutions/3m-silver-asset-labels.png",
+      "description": "3M Silver Asset Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-am-eas-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "AM EAS Labels",
+      "image": "/products/labels-solutions/am-eas-labels.jpg",
+      "description": "AM EAS Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-barcode-label-rolls",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Barcode Label Rolls",
+      "image": "/products/labels-solutions/barcode-label-rolls.png",
+      "description": "Barcode Label Rolls — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-chemical-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Chemical Labels",
+      "image": "/products/labels-solutions/chemical-labels.png",
+      "description": "Chemical Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-cosmetic-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Cosmetic Labels",
+      "image": "/products/labels-solutions/cosmetic-labels.png",
+      "description": "Cosmetic Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-foil-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Foil Labels",
+      "image": "/products/labels-solutions/foil-labels.png",
+      "description": "Foil Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-laboratory-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Laboratory Labels",
+      "image": "/products/labels-solutions/laboratory-labels.jpg",
+      "description": "Laboratory Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-logistic-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Logistic Labels",
+      "image": "/products/labels-solutions/logistic-labels.png",
+      "description": "Logistic Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-lubricant-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Lubricant Labels",
+      "image": "/products/labels-solutions/lubricant-labels.jpg",
+      "description": "Lubricant Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-pharma-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Pharma Labels",
+      "image": "/products/labels-solutions/pharma-labels.png",
+      "description": "Pharma Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-pharmacy-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Pharmacy Labels",
+      "image": "/products/labels-solutions/pharmacy-labels.png",
+      "description": "Pharmacy Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-product-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Product Labels",
+      "image": "/products/labels-solutions/product-labels.jpg",
+      "description": "Product Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-product-labels-and-stickers",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Product Labels & Stickers",
+      "image": "/products/labels-solutions/product-labels-and-stickers.png",
+      "description": "Product Labels & Stickers — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-rack-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Rack Labels",
+      "image": "/products/labels-solutions/rack-labels.png",
+      "description": "Rack Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-rack-labels-with-installation",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Rack Labels with Installation",
+      "image": "/products/labels-solutions/rack-labels-with-installation.png",
+      "description": "Rack Labels with Installation — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-removable-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Removable Labels",
+      "image": "/products/labels-solutions/removable-labels.png",
+      "description": "Removable Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-serialized-labels-printing",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Serialized Labels Printing",
+      "image": "/products/labels-solutions/serialized-labels-printing.jpg",
+      "description": "Serialized Labels Printing — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-silver-pet-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Silver PET Labels",
+      "image": "/products/labels-solutions/silver-pet-labels.jpg",
+      "description": "Silver PET Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-void-labels",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Void Labels",
+      "image": "/products/labels-solutions/void-labels.png",
+      "description": "Void Labels — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-wash-care-ribbons",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Wash Care Ribbons",
+      "image": "/products/labels-solutions/wash-care-ribbons.jpg",
+      "description": "Wash Care Ribbons — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-wax-resin-ribbons",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Wax Resin Ribbons",
+      "image": "/products/labels-solutions/wax-resin-ribbons.jpg",
+      "description": "Wax Resin Ribbons — high-quality printing by Al Falah Middle East."
+    },
+    {
+      "slug": "labels-solutions-wax-ribbons",
+      "folder": "labels-solutions",
+      "folderName": "Labels Solutions",
+      "name": "Wax Ribbons",
+      "image": "/products/labels-solutions/wax-ribbons.jpg",
+      "description": "Wax Ribbons — high-quality printing by Al Falah Middle East."
+    }
+  ]
+}
