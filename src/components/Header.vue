@@ -314,7 +314,7 @@ onUnmounted(() => {
 
 .logo-image {
   height: 104px;
-  width: 104px;
+  width: auto;
   display: block;
   vertical-align: middle;
   will-change: transform, filter;

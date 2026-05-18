@@ -22,6 +22,28 @@
             alt="Large format printer"
             class="ss-hero-img"
           />
+          <!-- Ink drops + surface splash synced per drop -->
+          <div class="ss-ink-drops" aria-hidden="true">
+            <!-- Centre cluster -->
+            <span class="ss-ink-drop ss-ink-drop--c" style="--left:44%; --delay:0s;   --dur:3.2s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--m" style="--left:47%; --delay:1.4s; --dur:2.8s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--y" style="--left:50%; --delay:0.6s; --dur:3.5s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--k" style="--left:53%; --delay:2.0s; --dur:3.0s;"></span>
+            <!-- Right-side cluster -->
+            <span class="ss-ink-drop ss-ink-drop--y" style="--left:63%; --delay:0.3s; --dur:3.3s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--c" style="--left:67%; --delay:1.8s; --dur:2.9s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--m" style="--left:71%; --delay:2.5s; --dur:3.6s;"></span>
+            <span class="ss-ink-drop ss-ink-drop--k" style="--left:74%; --delay:1.1s; --dur:3.1s;"></span>
+            <!-- Surface splashes — one per drop, same left + delay + dur -->
+            <span class="ss-ink-splash ss-ink-splash--c" style="--left:44%; --delay:0s;   --dur:3.2s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--m" style="--left:47%; --delay:1.4s; --dur:2.8s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--y" style="--left:50%; --delay:0.6s; --dur:3.5s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--k" style="--left:53%; --delay:2.0s; --dur:3.0s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--y" style="--left:63%; --delay:0.3s; --dur:3.3s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--c" style="--left:67%; --delay:1.8s; --dur:2.9s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--m" style="--left:71%; --delay:2.5s; --dur:3.6s;"><span class="ss-ink-glow"></span></span>
+            <span class="ss-ink-splash ss-ink-splash--k" style="--left:74%; --delay:1.1s; --dur:3.1s;"><span class="ss-ink-glow"></span></span>
+          </div>
           <div class="ss-hero-shadow" ref="shadowEl"></div>
         </div>
       </div>
@@ -413,13 +435,210 @@ onBeforeUnmount(() => {
   transform: translateZ(30px);
 }
 
+/* Ink drops — same style as Press In Action section */
+.ss-ink-drops {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: visible;
+  z-index: 2;
+}
+
+.ss-ink-drop {
+  position: absolute;
+  top: 54%;
+  left: var(--left);
+  width: 2.5px;
+  height: 32px;
+  border-radius: 50% 50% 50% 50% / 5% 5% 50% 50%;
+  opacity: 0;
+  animation: ssInkFall var(--dur, 3.2s) var(--delay, 0s) cubic-bezier(0.45, 0, 0.9, 0.35) infinite;
+  transform-origin: top center;
+}
+
+.ss-ink-drop--c { background: linear-gradient(to bottom, transparent 0%, #00aeef 100%); filter: drop-shadow(0 0 4px rgba(0,174,239,0.9)); }
+.ss-ink-drop--m { background: linear-gradient(to bottom, transparent 0%, #ec008c 100%); filter: drop-shadow(0 0 4px rgba(236,0,140,0.9)); }
+.ss-ink-drop--y { background: linear-gradient(to bottom, transparent 0%, #fff200 100%); filter: drop-shadow(0 0 4px rgba(255,242,0,0.9)); }
+.ss-ink-drop--k { background: linear-gradient(to bottom, transparent 0%, #9db3c9 100%); filter: drop-shadow(0 0 4px rgba(157,179,201,0.8)); }
+
+@keyframes ssInkFall {
+  0%   { top: 54%;  opacity: 0; }
+  6%   { opacity: 0.95; }
+  74%  { top: 115%; opacity: 0.95; }
+  75%  { top: 115%; opacity: 0; }
+  100% { top: 115%; opacity: 0; }
+}
+
+/* Surface splash — synced to drop impact at ~74% of duration */
+.ss-ink-splash {
+  position: absolute;
+  left: var(--left);
+  top: 115%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+
+.ss-ink-splash--c { color: #00aeef; }
+.ss-ink-splash--m { color: #ec008c; }
+.ss-ink-splash--y { color: #fff200; }
+.ss-ink-splash--k { color: #9db3c9; }
+
+.ss-ink-glow {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 24px;
+  height: 8px;
+  margin-left: -12px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, currentColor 0%, transparent 75%);
+  opacity: 0;
+  transform: scale(0);
+  filter: blur(1.5px);
+  animation: ssInkGlow var(--dur, 3.2s) var(--delay, 0s) ease-out infinite;
+}
+
+@keyframes ssInkGlow {
+  0%, 73%  { transform: scaleX(0) scaleY(0.4); opacity: 0; }
+  77%      { transform: scaleX(1.0) scaleY(1);  opacity: 1; }
+  88%      { transform: scaleX(1.4) scaleY(0.7); opacity: 0.5; }
+  100%     { transform: scaleX(1.9) scaleY(0.3); opacity: 0; }
+}
+
 .ss-hero-glow {
   position: absolute;
   inset: -10% -15% -15% -15%;
   background: radial-gradient(ellipse at center, rgba(74, 171, 222, 0.40), transparent 65%);
   filter: blur(50px);
   z-index: -1;
-  opacity: 0.7;
+  animation: glowPulse 4s ease-in-out infinite alternate;
+  will-change: opacity, transform;
+}
+@keyframes glowPulse {
+  0%   { opacity: 0.5; transform: scale(0.92); }
+  100% { opacity: 0.85; transform: scale(1.08); }
+}
+
+/* 3D Ink drops from printer */
+.hero-ink-drips {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  transform: translateZ(30px);
+}
+
+.hero-ink {
+  --size: 5px;
+  position: absolute;
+  left: var(--x);
+  top: 40%;
+  width: var(--size);
+  height: calc(var(--size) * 3);
+  border-radius: 40% 40% 50% 50% / 15% 15% 85% 85%;
+  opacity: 0;
+  animation: heroInkFall var(--dur, 3s) var(--delay, 0s) cubic-bezier(0.2, 0, 0.8, 1) infinite;
+  filter: blur(0.2px);
+}
+
+/* Glossy specular highlight */
+.hero-ink::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: 15%;
+  width: 40%;
+  height: 25%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,255,255,0.7), transparent);
+  filter: blur(0.5px);
+}
+
+/* Splash on impact */
+.hero-ink::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: inherit;
+  opacity: 0;
+  filter: blur(3px);
+  transform: translateX(-50%);
+  animation: inkSplash var(--dur, 3s) var(--delay, 0s) cubic-bezier(0.2, 0, 0.8, 1) infinite;
+}
+
+.hero-ink--cyan {
+  background: radial-gradient(ellipse at 30% 20%, #00e5ff, #0097d4);
+  box-shadow: 0 2px 8px rgba(0,174,239,0.4), 0 0 20px rgba(0,174,239,0.15);
+}
+.hero-ink--magenta {
+  background: radial-gradient(ellipse at 30% 20%, #ff4dbf, #d4008c);
+  box-shadow: 0 2px 8px rgba(236,0,140,0.4), 0 0 20px rgba(236,0,140,0.15);
+}
+.hero-ink--yellow {
+  background: radial-gradient(ellipse at 30% 20%, #ffe44d, #f0c800);
+  box-shadow: 0 2px 8px rgba(255,242,0,0.4), 0 0 20px rgba(255,242,0,0.15);
+}
+.hero-ink--key {
+  background: radial-gradient(ellipse at 30% 20%, #5a5a66, #1a1a22);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.3), 0 0 20px rgba(0,0,0,0.1);
+}
+
+@keyframes heroInkFall {
+  0%   { top: 38%; opacity: 0; transform: scaleY(0.5) scaleX(1); }
+  4%   { opacity: 0.9; transform: scaleY(1) scaleX(0.85); }
+  50%  { top: 70%; opacity: 0.85; transform: scaleY(1.8) scaleX(0.65); }
+  84%  { top: 92%; opacity: 0.9; transform: scaleY(1.2) scaleX(0.9); }
+  88%  { top: 94%; opacity: 0;  transform: scaleY(0.15) scaleX(2); }
+  100% { top: 94%; opacity: 0;  transform: scaleY(0) scaleX(0); }
+}
+
+@keyframes inkSplash {
+  0%, 85% { width: 0; height: 0; opacity: 0; }
+  90%     { width: 16px; height: 4px; opacity: 0.5; }
+  100%    { width: 24px; height: 1px; opacity: 0; }
+}
+
+/* ── Surface splash: ripple rings + flying beads, synced to each drop ── */
+.hero-splash {
+  position: absolute;
+  left: var(--x);
+  top: 94%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.hero-splash--cyan    { color: #00eaff; }
+.hero-splash--magenta { color: #ff4dbf; }
+.hero-splash--yellow  { color: #ffe44d; }
+.hero-splash--key     { color: #9db6c8; }
+
+.hero-glow {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 18px;
+  height: 6px;
+  margin-left: -9px;
+  margin-top: -3px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, currentColor 0%, transparent 75%);
+  opacity: 0;
+  transform: scale(0);
+  filter: blur(1.5px);
+  animation: heroSplashGlow var(--dur, 3s) var(--delay, 0s) ease-out infinite;
+}
+
+@keyframes heroSplashGlow {
+  0%, 85%  { transform: scaleX(0) scaleY(0.4); opacity: 0; }
+  89%      { transform: scaleX(0.9) scaleY(1); opacity: 0.8; }
+  94%      { transform: scaleX(1.2) scaleY(0.85); opacity: 0.55; }
+  100%     { transform: scaleX(1.5) scaleY(0.6); opacity: 0; }
 }
 
 .ss-hero-shadow {
@@ -808,6 +1027,7 @@ onBeforeUnmount(() => {
   }
   .ss-hero-glow,
   .ss-hero-shadow { display: none !important; }
+  .hero-ink-drips { display: none !important; }
 
   /* Text content below image */
   .ss-panel {
